@@ -1,0 +1,105 @@
+{
+  "dataset_id": "bnboost-airbnb-listing-benchmarks-2026-v3",
+  "updated_at": "2026-12-06",
+  "total_completed_audits": 987,
+  "distinct_scored_listings": 710,
+  "license": "CC-BY-4.0",
+  "attribution_url_fr": "https://bnboost.app/fr/blog/barometre-annonces-airbnb-2026",
+  "attribution_url_en": "https://bnboost.app/en/blog/airbnb-listings-barometer-2026",
+  "methodology_caveat": "This dataset aggregates anonymized public-page audits requested by hosts through BnBoost (1,008 launched audits, 987 completed audits: 835 free scores and 152 paid full audits across 710 distinct scored listings, plus 88 paid AI readability evaluations). Because the sample reflects hosts who actively sought an audit, scores skew upward compared to random Airbnb inventory. Pricing and review scores also reflect public listing rate visibility and cold-start effects on newer listings with few reviews. Zero personal data or listing identifiers are included.",
+  "funnel_split_pct": {
+    "strong_booking_weak_click": 26,
+    "strong_click_weak_booking": 1,
+    "weak_both": 23
+  },
+  "benchmarks": [
+    {
+      "dimension_key": "overall",
+      "dimension_label_en": "Overall score",
+      "dimension_label_fr": "Score global",
+      "sample_size": 710,
+      "mean_score_100": 65,
+      "median_score_100": 64,
+      "pct_below_60": 31,
+      "pct_below_40": 0,
+      "scope_note": "All 710 distinct scored Airbnb listings (835 free scores + 152 full paid audits across 987 completed audits)"
+    },
+    {
+      "dimension_key": "pricing",
+      "dimension_label_en": "Pricing",
+      "dimension_label_fr": "Tarification",
+      "sample_size": 710,
+      "mean_score_100": 55,
+      "median_score_100": null,
+      "pct_below_60": 96,
+      "pct_below_40": 1,
+      "scope_note": "Public listing rate visibility caveat applies"
+    },
+    {
+      "dimension_key": "reviews_reputation",
+      "dimension_label_en": "Reviews & reputation",
+      "dimension_label_fr": "Avis et réputation",
+      "sample_size": 710,
+      "mean_score_100": 37,
+      "median_score_100": null,
+      "pct_below_60": 71,
+      "pct_below_40": 49,
+      "scope_note": "Includes cold-start penalty on newer listings with few reviews"
+    },
+    {
+      "dimension_key": "algorithm_signals",
+      "dimension_label_en": "Algorithm signals",
+      "dimension_label_fr": "Signaux algorithme",
+      "sample_size": 710,
+      "mean_score_100": 60,
+      "median_score_100": null,
+      "pct_below_60": 57,
+      "pct_below_40": 3,
+      "scope_note": "Response rate, Instant Book, Superhost, calendar signals"
+    },
+    {
+      "dimension_key": "copy_title_description",
+      "dimension_label_en": "Copy (title & description)",
+      "dimension_label_fr": "Copy (titre et description)",
+      "sample_size": 710,
+      "mean_score_100": 72,
+      "median_score_100": null,
+      "pct_below_60": 21,
+      "pct_below_40": 2,
+      "scope_note": "Title structure, opening line density, and full description length"
+    },
+    {
+      "dimension_key": "competitive_position",
+      "dimension_label_en": "Competitive position",
+      "dimension_label_fr": "Position concurrentielle",
+      "sample_size": 710,
+      "mean_score_100": 77,
+      "median_score_100": null,
+      "pct_below_60": 15,
+      "pct_below_40": 4,
+      "scope_note": "Comparison against nearby listings of matching capacity"
+    },
+    {
+      "dimension_key": "photos",
+      "dimension_label_en": "Photos",
+      "dimension_label_fr": "Photos",
+      "sample_size": 710,
+      "mean_score_100": 82,
+      "median_score_100": null,
+      "pct_below_60": 10,
+      "pct_below_40": 1,
+      "scope_note": "Gallery coverage, order, and cover click appeal"
+    },
+    {
+      "dimension_key": "llm_readiness",
+      "dimension_label_en": "AI readability (llm_readiness)",
+      "dimension_label_fr": "Lisibilité IA (llm_readiness)",
+      "sample_size": 88,
+      "mean_score_100": 67,
+      "median_score_100": 68,
+      "pct_below_60": 27,
+      "pct_below_40": null,
+      "scope_note": "Measured on 88 paid full audit reports"
+    }
+  ]
+}

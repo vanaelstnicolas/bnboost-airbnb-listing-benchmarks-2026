@@ -1,0 +1,9 @@
+dataset_id,updated_at,dimension_key,dimension_label_en,dimension_label_fr,sample_size,mean_score_100,median_score_100,pct_below_60,pct_below_40,scope_note
+bnboost-airbnb-listing-benchmarks-2026-v3,2026-12-06,overall,Overall score,Score global,710,65,64,31,0,All 710 distinct scored Airbnb listings (835 free scores + 152 full paid audits across 987 completed audits)
+bnboost-airbnb-listing-benchmarks-2026-v3,2026-12-06,pricing,Pricing,Tarification,710,55,,96,1,Public listing rate visibility caveat applies
+bnboost-airbnb-listing-benchmarks-2026-v3,2026-12-06,reviews_reputation,Reviews & reputation,Avis et réputation,710,37,,71,49,Includes cold-start penalty on newer listings with few reviews
+bnboost-airbnb-listing-benchmarks-2026-v3,2026-12-06,algorithm_signals,Algorithm signals,Signaux algorithme,710,60,,57,3,"Response rate, Instant Book, Superhost, calendar signals"
+bnboost-airbnb-listing-benchmarks-2026-v3,2026-12-06,copy_title_description,Copy (title & description),Copy (titre et description),710,72,,21,2,"Title structure, opening line density, and full description length"
+bnboost-airbnb-listing-benchmarks-2026-v3,2026-12-06,competitive_position,Competitive position,Position concurrentielle,710,77,,15,4,Comparison against nearby listings of matching capacity
+bnboost-airbnb-listing-benchmarks-2026-v3,2026-12-06,photos,Photos,Photos,710,82,,10,1,"Gallery coverage, order, and cover click appeal"
+bnboost-airbnb-listing-benchmarks-2026-v3,2026-12-06,llm_readiness,AI readability (llm_readiness),Lisibilité IA (llm_readiness),88,67,68,27,,Measured on 88 paid full audit reports

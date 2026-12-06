@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "BnBoost Airbnb Listing Benchmarks 2026"
+message: "If you use this dataset, please cite it using the metadata from this file."
+type: dataset
+authors:
+  - name: "BnBoost"
+version: "3.0.0"
+date-released: "2026-12-06"
+license: "CC-BY-4.0"
+url: "https://bnboost.app/en/blog/airbnb-listings-barometer-2026"
